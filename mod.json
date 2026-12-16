@@ -1,0 +1,34 @@
+{
+  "geode": "1.9.0",
+  "gd": {
+    "win": "2.2071",
+    "android": "2.2071",
+    "mac": "2.2071",
+    "ios": "2.2071"
+  },
+  "id": "decorstudio.autodecor",
+  "name": "Auto Decor",
+  "version": "v1.0.0",
+  "developer": "decorstudio",
+  "description": "Auto-decorate your level from the editor with one button",
+  "dependencies": {
+    "geode.node-ids": ">=1.0.0"
+  },
+  "tags": ["editor", "utility", "content"],
+  "settings": {
+    "custom-ids": {
+      "name": "Custom decor IDs",
+      "description": "Object IDs for the 'Custom' palette, separated by commas (e.g. 15,16,17)",
+      "type": "string",
+      "default": "15,16,17,18,19"
+    },
+    "seed": {
+      "name": "Random seed",
+      "description": "0 = random every time. Any other number gives repeatable results.",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 999999
+    }
+  }
+}
